@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+</head>
+<body>
+
+<form class="form-signin" style="width:500px;">
+	<div class="form-group">
+        <div id="dvEnregistrement">
+            <button type="button" id="btnRecord" class="btn btn-info">
+                <span class="glyphicon glyphicon-facetime-video"></span> Commencer
+            </button>
+            <button type="button" id="btnStopRecord" class="btn btn-warning" style="display:none;">
+                <span class="glyphicon glyphicon-facetime-video"></span> Arreter
+            </button>
+        </div>
+        <div id="dvEnregistrementTermine" style="display:none;">
+            <div class="form-group">
+                <input type="text" class="form-control" id="title" placeholder="titre du test" />
+            </div>
+            <div class="form-group">
+                <button type="button" class="btn btn-warning" id="bEnregistrer" >Enregistrer</button>
+            </div>
+            <!--<br />
+            <textarea class="form-control" rows="5" id="jsonRecord"></textarea>-->
+        </div>
+	</div>
+
+</form>
+<a id="bDeconnexion">Deconnexion</a>
+
+    <script src="jquery.min.js"></script>
+    <script src="popup.js"></script>
+    <script src="global.js"></script>
+    <script type="text/javascript" src="background.js"></script>
+    <!-- Latest compiled and minified CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
+</body>
+
+
+</html>

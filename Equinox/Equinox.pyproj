@@ -1,0 +1,234 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <Name>Equinox</Name>
+    <RootNamespace>Equinox</RootNamespace>
+    <InterpreterId>
+    </InterpreterId>
+    <InterpreterVersion>
+    </InterpreterVersion>
+    <SccProjectName>SAK</SccProjectName>
+    <SccProvider>SAK</SccProvider>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+    <WebBrowserPort>52770</WebBrowserPort>
+  </PropertyGroup>
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>028f44a8-e9d4-409a-818c-4058281b3c3b</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <ProjectTypeGuids>{5F0BE9CA-D677-4A4D-8806-6076C0FAAD37};{349c5851-65df-11da-9384-00065b846f21};{888888a0-9f3d-457c-b088-3a5042f75d52}</ProjectTypeGuids>
+    <StartupFile>manage.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <LaunchProvider>Django launcher</LaunchProvider>
+    <OutputPath>.</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="api\models.py" />
+    <Compile Include="api\result.py" />
+    <Compile Include="api\SeleniumBuilder.py" />
+    <Compile Include="api\serializers.py" />
+    <Compile Include="api\tests.py" />
+    <Compile Include="api\urls.py" />
+    <Compile Include="api\views.py" />
+    <Compile Include="api\__init__.py" />
+    <Compile Include="app\forms.py" />
+    <Compile Include="app\models.py" />
+    <Compile Include="app\tests.py" />
+    <Compile Include="app\views.py" />
+    <Compile Include="app\__init__.py" />
+    <Compile Include="manage.py" />
+    <Compile Include="Equinox\__init__.py" />
+    <Compile Include="Equinox\settings.py" />
+    <Compile Include="Equinox\urls.py" />
+    <Compile Include="Equinox\wsgi.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="api\" />
+    <Folder Include="api\templates\" />
+    <Folder Include="app\" />
+    <Folder Include="app\static\" />
+    <Folder Include="app\static\app\" />
+    <Folder Include="app\static\app\content\" />
+    <Folder Include="app\static\app\fonts\" />
+    <Folder Include="app\static\app\scripts\" />
+    <Folder Include="app\static\app\vendor\" />
+    <Folder Include="app\static\app\vendor\animate.css\" />
+    <Folder Include="app\static\app\vendor\animo.js\" />
+    <Folder Include="app\static\app\vendor\bootstrap\" />
+    <Folder Include="app\static\app\vendor\bootstrap\dist\" />
+    <Folder Include="app\static\app\vendor\bootstrap\dist\css\" />
+    <Folder Include="app\static\app\vendor\bootstrap\dist\js\" />
+    <Folder Include="app\static\app\vendor\chosen_v1.2.0\" />
+    <Folder Include="app\static\app\vendor\flot-spline\" />
+    <Folder Include="app\static\app\vendor\flot-spline\js\" />
+    <Folder Include="app\static\app\vendor\flot.tooltip\" />
+    <Folder Include="app\static\app\vendor\flot.tooltip\js\" />
+    <Folder Include="app\static\app\vendor\Flot\" />
+    <Folder Include="app\static\app\vendor\fontawesome\" />
+    <Folder Include="app\static\app\vendor\fontawesome\css\" />
+    <Folder Include="app\static\app\vendor\fontawesome\fonts\" />
+    <Folder Include="app\static\app\vendor\html.sortable\" />
+    <Folder Include="app\static\app\vendor\html.sortable\dist\" />
+    <Folder Include="app\static\app\vendor\jQuery-Storage-API\" />
+    <Folder Include="app\static\app\vendor\jquery.easing\" />
+    <Folder Include="app\static\app\vendor\jquery.easing\js\" />
+    <Folder Include="app\static\app\vendor\jquery\" />
+    <Folder Include="app\static\app\vendor\jquery\dist\" />
+    <Folder Include="app\static\app\vendor\loaders.css\" />
+    <Folder Include="app\static\app\vendor\modernizr\" />
+    <Folder Include="app\static\app\vendor\nestable\" />
+    <Folder Include="app\static\app\vendor\parsleyjs\" />
+    <Folder Include="app\static\app\vendor\parsleyjs\dist\" />
+    <Folder Include="app\static\app\vendor\simple-line-icons\" />
+    <Folder Include="app\static\app\vendor\simple-line-icons\css\" />
+    <Folder Include="app\static\app\vendor\simple-line-icons\fonts\" />
+    <Folder Include="app\static\app\vendor\spinkit\" />
+    <Folder Include="app\static\app\vendor\spinkit\css\" />
+    <Folder Include="app\static\app\vendor\sweetalert\" />
+    <Folder Include="app\static\app\vendor\sweetalert\dist\" />
+    <Folder Include="app\static\app\vendor\whirl\" />
+    <Folder Include="app\static\app\vendor\whirl\dist\" />
+    <Folder Include="app\templates\" />
+    <Folder Include="app\templates\app\" />
+    <Folder Include="Equinox\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="api\templates\index.html" />
+    <Content Include="app\static\app\content\app-rtl.css" />
+    <Content Include="app\static\app\content\app.css" />
+    <Content Include="app\static\app\content\bootstrap-rtl.css" />
+    <Content Include="app\static\app\content\bootstrap.css" />
+    <Content Include="app\static\app\content\global.css" />
+    <Content Include="app\static\app\content\theme-a.css" />
+    <Content Include="app\static\app\content\theme-b.css" />
+    <Content Include="app\static\app\content\theme-c.css" />
+    <Content Include="app\static\app\content\theme-d.css" />
+    <Content Include="app\static\app\content\theme-e.css" />
+    <Content Include="app\static\app\content\theme-f.css" />
+    <Content Include="app\static\app\content\theme-g.css" />
+    <Content Include="app\static\app\content\theme-h.css" />
+    <Content Include="app\static\app\scripts\app.js" />
+    <Content Include="app\static\app\scripts\equi_suite.js" />
+    <Content Include="app\static\app\scripts\equi_suites.js" />
+    <Content Include="app\static\app\scripts\equi_test.js" />
+    <Content Include="app\static\app\scripts\equi_test_creation.js" />
+    <Content Include="app\static\app\scripts\equi_test_modification.js" />
+    <Content Include="app\static\app\scripts\global.js" />
+    <Content Include="app\static\app\scripts\respond.js" />
+    <Content Include="app\static\app\scripts\respond.min.js" />
+    <None Include="app\static\app\scripts\_references.js" />
+    <Content Include="app\static\app\vendor\animate.css\animate.min.css" />
+    <Content Include="app\static\app\vendor\animo.js\animo.js" />
+    <Content Include="app\static\app\vendor\bootstrap\dist\css\bootstrap.css" />
+    <Content Include="app\static\app\vendor\bootstrap\dist\js\bootstrap.js" />
+    <Content Include="app\static\app\vendor\chosen_v1.2.0\chosen-sprite%402x.png" />
+    <Content Include="app\static\app\vendor\chosen_v1.2.0\chosen-sprite.png" />
+    <Content Include="app\static\app\vendor\chosen_v1.2.0\chosen.jquery.min.js" />
+    <Content Include="app\static\app\vendor\chosen_v1.2.0\chosen.min.css" />
+    <Content Include="app\static\app\vendor\flot-spline\js\jquery.flot.spline.min.js" />
+    <Content Include="app\static\app\vendor\flot.tooltip\js\jquery.flot.tooltip.min.js" />
+    <Content Include="app\static\app\vendor\Flot\jquery.flot.categories.js" />
+    <Content Include="app\static\app\vendor\Flot\jquery.flot.js" />
+    <Content Include="app\static\app\vendor\Flot\jquery.flot.pie.js" />
+    <Content Include="app\static\app\vendor\Flot\jquery.flot.resize.js" />
+    <Content Include="app\static\app\vendor\Flot\jquery.flot.time.js" />
+    <Content Include="app\static\app\vendor\fontawesome\css\font-awesome.min.css" />
+    <Content Include="app\static\app\vendor\fontawesome\fonts\fontawesome-webfont.eot" />
+    <Content Include="app\static\app\vendor\fontawesome\fonts\fontawesome-webfont.svg" />
+    <Content Include="app\static\app\vendor\fontawesome\fonts\fontawesome-webfont.ttf" />
+    <Content Include="app\static\app\vendor\fontawesome\fonts\fontawesome-webfont.woff" />
+    <Content Include="app\static\app\vendor\fontawesome\fonts\fontawesome-webfont.woff2" />
+    <Content Include="app\static\app\vendor\fontawesome\fonts\FontAwesome.otf" />
+    <Content Include="app\static\app\vendor\html.sortable\dist\html.sortable.js" />
+    <Content Include="app\static\app\vendor\jQuery-Storage-API\jquery.storageapi.js" />
+    <Content Include="app\static\app\vendor\jquery.easing\js\jquery.easing.js" />
+    <Content Include="app\static\app\vendor\jquery\dist\jquery.js" />
+    <Content Include="app\static\app\vendor\loaders.css\loaders.css" />
+    <Content Include="app\static\app\vendor\modernizr\modernizr.js" />
+    <Content Include="app\static\app\vendor\nestable\jquery.nestable.js" />
+    <Content Include="app\static\app\vendor\parsleyjs\dist\parsley.min.js" />
+    <Content Include="app\static\app\vendor\simple-line-icons\css\simple-line-icons.css" />
+    <Content Include="app\static\app\vendor\simple-line-icons\fonts\Simple-Line-Icons.eot" />
+    <Content Include="app\static\app\vendor\simple-line-icons\fonts\Simple-Line-Icons.svg" />
+    <Content Include="app\static\app\vendor\simple-line-icons\fonts\Simple-Line-Icons.ttf" />
+    <Content Include="app\static\app\vendor\simple-line-icons\fonts\Simple-Line-Icons.woff" />
+    <Content Include="app\static\app\vendor\spinkit\css\spinkit.css" />
+    <Content Include="app\static\app\vendor\sweetalert\dist\sweetalert.css" />
+    <Content Include="app\static\app\vendor\sweetalert\dist\sweetalert.min.js" />
+    <Content Include="app\static\app\vendor\whirl\dist\whirl.css" />
+    <Content Include="app\templates\app\inscription.html" />
+    <Content Include="app\templates\app\suites.html" />
+    <Content Include="app\templates\app\suite_detail.html" />
+    <Content Include="app\templates\app\test_creation.html" />
+    <Content Include="app\templates\app\test_detail.html" />
+    <Content Include="app\templates\app\tests.html" />
+    <Content Include="app\templates\app\test_modification.html" />
+    <Content Include="app\templates\app\test_run_detail.html" />
+    <Content Include="requirements.txt" />
+    <Content Include="app\static\app\fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="app\static\app\fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="app\static\app\fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="app\static\app\fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="app\templates\app\index.html" />
+    <Content Include="app\templates\app\layout.html" />
+    <Content Include="app\templates\app\login.html" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="readme.mht">
+      <SubType>WebBrowser</SubType>
+    </None>
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.Django.targets" />
+  <!-- Specify pre- and post-build commands in the BeforeBuild and 
+       AfterBuild targets below. -->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <AutoAssignPort>True</AutoAssignPort>
+          <UseCustomServer>True</UseCustomServer>
+          <CustomServerUrl>http://localhost</CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}" User="">
+        <WebProjectProperties>
+          <StartPageUrl>
+          </StartPageUrl>
+          <StartAction>CurrentPage</StartAction>
+          <AspNetDebugging>True</AspNetDebugging>
+          <SilverlightDebugging>False</SilverlightDebugging>
+          <NativeDebugging>False</NativeDebugging>
+          <SQLDebugging>False</SQLDebugging>
+          <ExternalProgram>
+          </ExternalProgram>
+          <StartExternalURL>
+          </StartExternalURL>
+          <StartCmdLineArguments>
+          </StartCmdLineArguments>
+          <StartWorkingDirectory>
+          </StartWorkingDirectory>
+          <EnableENC>False</EnableENC>
+          <AlwaysStartWebServerOnDebug>False</AlwaysStartWebServerOnDebug>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>
